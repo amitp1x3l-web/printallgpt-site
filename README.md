@@ -12,4 +12,4 @@ Open `index.html` in a web browser. No build step is needed.
 
 ## License
 
-No license is currently included in this repository.
+This repository is licensed under the MIT License. See [LICENSE](LICENSE).
